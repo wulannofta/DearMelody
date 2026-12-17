@@ -1,0 +1,276 @@
+
+:root {
+    --dm-navy: #202C50;
+    --dm-blue: #465A88;
+    --dm-lavender: #B9B9EA;
+    --dm-bg: #E9E8F6;
+}
+
+body {
+    background: var(--dm-bg) !important;
+}
+
+/* SIDEBAR */
+.app-sidebar {
+    background: var(--dm-navy) !important;
+    color: white;
+}
+
+.sidebar-brand {
+    background: var(--dm-navy) !important;
+    border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.sidebar-brand .brand-link {
+    color: white !important;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.app-sidebar .nav-link {
+    color: #E3E6F2 !important;
+    border-radius: 9px;
+    margin: 3px 10px;
+    padding: 11px 13px;
+}
+
+.app-sidebar .nav-link:hover,
+.app-sidebar .nav-link.active {
+    background: var(--dm-blue) !important;
+    color: white !important;
+}
+
+.app-sidebar .nav-icon {
+    color: var(--dm-lavender) !important;
+}
+
+.app-sidebar .nav-link p {
+    margin-bottom: 0;
+}
+
+/* HEADER */
+.app-header {
+    background: white !important;
+    border-bottom: 1px solid #e5e7ef;
+}
+
+.app-header .nav-link {
+    color: var(--dm-navy) !important;
+}
+
+/* KONTEN */
+.app-main {
+    background: var(--dm-bg) !important;
+}
+
+.app-content-header h1 {
+    color: var(--dm-navy);
+    font-weight: 700;
+}
+
+.breadcrumb-item a {
+    color: var(--dm-blue);
+    text-decoration: none;
+}
+
+.breadcrumb-item.active {
+    color: #68738e;
+}
+
+/* KARTU */
+.content-card {
+    border: 0;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(32,44,80,.06);
+}
+
+.content-card .card-title {
+    color: var(--dm-navy);
+    font-weight: 700;
+}
+
+/* RINGKASAN */
+.summary-box {
+    background: white;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(32,44,80,.06);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.summary-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    background: var(--dm-blue);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    flex-shrink: 0;
+}
+
+.summary-box h4 {
+    color: var(--dm-navy);
+    font-weight: 700;
+    margin: 0;
+}
+
+.summary-box p {
+    color: #75809a;
+    margin: 0;
+    font-size: 13px;
+}
+
+/* TABEL */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.table-pesan {
+    width: 100%;
+    min-width: 900px;
+    margin-bottom: 0;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.table-pesan thead th {
+    background: #f1f2fa !important;
+    color: var(--dm-navy) !important;
+    font-weight: 600;
+    border: none !important;
+    padding: 16px 12px !important;
+    white-space: nowrap;
+    text-align: left !important;
+}
+
+.table-pesan tbody td {
+    color: #505b75;
+    padding: 18px 12px !important;
+    vertical-align: middle;
+    border-bottom: 1px solid #e9eaf1;
+}
+
+.table-pesan tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.table-pesan tbody tr:hover {
+    background: #fafaff;
+}
+
+/* NOMOR */
+.nomor-pesan {
+    text-align: center !important;
+}
+
+/* PENERIMA */
+.penerima-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pesan-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #E9E8F6;
+    color: var(--dm-blue);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.penerima-info strong {
+    color: var(--dm-navy);
+}
+
+/* ISI PESAN */
+.table-pesan tbody td.kolom-isi-pesan {
+    text-align: left !important;
+    vertical-align: middle !important;
+    padding: 18px 15px !important;
+}
+
+.table-pesan tbody td.kolom-isi-pesan .isi-pesan {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    text-align: left !important;
+    text-indent: 0 !important;
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+    word-break: normal !important;
+    line-height: 1.7;
+    color: #505b75;
+    font-size: 14px;
+}
+
+/* MUSIK */
+.musik-info strong {
+    display: block;
+    color: var(--dm-navy);
+    overflow-wrap: anywhere;
+}
+
+.musik-info small {
+    color: #75809a;
+}
+
+.spotify-link {
+    display: inline-block;
+    margin-top: 5px;
+    color: #1DB954;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.spotify-link:hover {
+    color: #168b40;
+    text-decoration: underline;
+}
+
+/* TANGGAL */
+.tanggal-pesan {
+    white-space: nowrap;
+    font-size: 13px;
+    color: #68738e;
+}
+
+/* TOMBOL HAPUS */
+.btn-delete {
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 7px 12px;
+    white-space: nowrap;
+}
+
+.btn-delete:hover {
+    background: #bb2d3b;
+    color: white;
+}
+
+/* FOOTER */
+.page-footer {
+    color: #7b849b;
+    font-size: 13px;
+}
+
+@media(max-width: 768px) {
+    .content-card .card-body {
+        padding: 15px !important;
+    }
+}

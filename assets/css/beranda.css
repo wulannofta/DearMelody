@@ -1,0 +1,247 @@
+
+:root {
+    --dm-navy: #202C50;
+    --dm-blue: #465A88;
+    --dm-lavender: #B9B9EA;
+    --dm-bg: #E9E8F6;
+}
+
+body {
+    background: var(--dm-bg);
+    color: #20263a;
+}
+
+.app-main {
+    background: var(--dm-bg);
+    min-height: 100vh;
+}
+
+.app-header {
+    background: #fff;
+    border-bottom: 1px solid #e9eaf2;
+}
+
+.app-sidebar,
+.sidebar-brand {
+    background: var(--dm-navy) !important;
+}
+
+.brand-link {
+    color: #fff !important;
+    font-weight: 700;
+}
+
+.sidebar-menu .nav-link {
+    color: #dfe5f7;
+    border-radius: 10px;
+    margin: 3px 10px;
+}
+
+.sidebar-menu .nav-link:hover,
+.sidebar-menu .nav-link.active {
+    color: #fff;
+    background: var(--dm-blue);
+}
+
+.sidebar-menu .nav-icon {
+    color: var(--dm-lavender);
+}
+
+.nav-header {
+    color: #aeb9d8 !important;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.hero-box {
+    position: relative;
+    overflow: hidden;
+    border-radius: 24px;
+    padding: 48px 34px;
+    background: linear-gradient(120deg, #fff 0%, #f4f3ff 58%, #e5e5ff 100%);
+    box-shadow: 0 10px 35px rgba(32,44,80,.07);
+}
+
+.hero-box:after {
+    content: '♫';
+    position: absolute;
+    right: 7%;
+    top: -42px;
+    font-size: 230px;
+    color: rgba(185,185,234,.18);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 690px;
+}
+
+.hero-title {
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.15;
+    font-weight: 800;
+    color: #151d31;
+}
+
+.hero-title span {
+    background: linear-gradient(90deg, #4169e1, #8b35e8);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.btn-dm {
+    background: var(--dm-navy);
+    color: #fff;
+    border-radius: 11px;
+    padding: 11px 20px;
+    font-weight: 600;
+}
+
+.btn-dm:hover {
+    background: var(--dm-blue);
+    color: #fff;
+}
+
+.btn-outline-dm {
+    border: 1px solid #d6d9e7;
+    background: #fff;
+    color: var(--dm-navy);
+    border-radius: 11px;
+    padding: 11px 20px;
+    font-weight: 600;
+}
+
+.section-heading {
+    color: var(--dm-navy);
+    font-weight: 750;
+}
+
+.message-track-wrap {
+    overflow: hidden;
+    width: 100%;
+    padding: 8px 0 18px;
+}
+
+.message-track {
+    display: flex;
+    width: max-content;
+    gap: 18px;
+    animation: slideMessages 42s linear infinite;
+}
+
+.message-track-wrap:hover .message-track {
+    animation-play-state: paused;
+}
+
+@keyframes slideMessages {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+.message-card {
+    width: 285px;
+    min-height: 205px;
+    flex: 0 0 285px;
+    border: 0;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 7px 20px rgba(32,44,80,.09);
+    color: inherit;
+    text-decoration: none;
+    transition: .2s;
+}
+
+.message-card:hover {
+    transform: translateY(-5px);
+    color: inherit;
+}
+
+.message-card-body {
+    padding: 19px;
+    display: flex;
+    flex-direction: column;
+    min-height: 205px;
+}
+
+.to-label {
+    align-self: flex-start;
+    border-radius: 20px;
+    padding: 5px 11px;
+    background: #e5edff;
+    color: #3c5d9c;
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.message-preview {
+    margin: 17px 0;
+    color: #4a5062;
+    font-size: 14px;
+    line-height: 1.5;
+    min-height: 43px;
+    overflow: hidden;
+    display: -webkit-box;
+    line-clamp: 2;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.song-info {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid #f0f1f6;
+}
+
+.song-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    background: #eeedff;
+    color: #6659b8;
+    font-size: 19px;
+}
+
+.spotify-label {
+    color: #1DB954;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.empty-state {
+    background: #fff;
+    border-radius: 18px;
+    padding: 35px 20px;
+    text-align: center;
+    color: #6b7280;
+}
+
+@media (max-width: 767px) {
+    .hero-box {
+        padding: 34px 22px;
+    }
+
+    .hero-box:after {
+        right: -15px;
+        font-size: 150px;
+    }
+
+    .message-card {
+        width: 255px;
+        flex-basis: 255px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .message-track {
+        animation: none;
+    }
+}

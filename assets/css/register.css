@@ -1,0 +1,91 @@
+
+body {
+    background: #eaf1f8;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+.register-box {
+    width: 400px;
+    max-width: 92%;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.brand {
+    text-align: center;
+    color: #315d8a;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.form-control {
+    border-radius: 6px;
+    height: 42px;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper .form-control {
+    padding-right: 42px;
+}
+
+/* Posisi ikon mata */
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 10px;
+    border: none;
+    background: none;
+    color: #777;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 0;
+}
+
+.toggle-password:hover {
+    color: #315d8a;
+}
+
+.btn-register {
+    background: #315d8a;
+    color: white;
+    width: 100%;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.btn-register:hover {
+    background: #24496f;
+    color: white;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.footer a {
+    color: #315d8a;
+    font-weight: bold;
+    text-decoration: none;
+}

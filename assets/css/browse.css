@@ -1,0 +1,224 @@
+
+:root {
+    --dm-navy: #202C50;
+    --dm-blue: #465A88;
+    --dm-lavender: #B9B9EA;
+    --dm-bg: #E9E8F6;
+}
+
+body {
+    background: var(--dm-bg);
+    color: #20263a;
+}
+
+.app-main {
+    background: var(--dm-bg);
+    min-height: 100vh;
+}
+
+.app-header {
+    background: #fff;
+    border-bottom: 1px solid #e9eaf2;
+}
+
+.app-sidebar,
+.sidebar-brand {
+    background: var(--dm-navy) !important;
+}
+
+.brand-link {
+    color: #fff !important;
+    font-weight: 700;
+}
+
+.sidebar-menu .nav-link {
+    color: #dfe5f7;
+    border-radius: 10px;
+    margin: 3px 10px;
+}
+
+.sidebar-menu .nav-link:hover,
+.sidebar-menu .nav-link.active {
+    color: #fff;
+    background: var(--dm-blue);
+}
+
+.sidebar-menu .nav-icon {
+    color: var(--dm-lavender);
+}
+
+.nav-header {
+    color: #aeb9d8 !important;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.page-heading {
+    color: var(--dm-navy);
+    font-weight: 800;
+}
+
+.search-card {
+    background: #fff;
+    border: 0;
+    border-radius: 19px;
+    padding: 20px;
+    box-shadow: 0 7px 25px rgba(32,44,80,.06);
+}
+
+.search-input {
+    border: 1px solid #dfe2ef;
+    border-radius: 11px 0 0 11px;
+    padding: 13px 15px;
+    height: 48px;
+}
+
+.search-input:focus {
+    border-color: var(--dm-lavender);
+    box-shadow: 0 0 0 3px rgba(185,185,234,.2);
+}
+
+.search-button {
+    height: 48px;
+    padding: 0 21px;
+    background: var(--dm-navy);
+    color: #fff;
+    border: 0;
+    border-radius: 0 11px 11px 0;
+}
+
+.search-button:hover {
+    background: var(--dm-blue);
+    color: #fff;
+}
+
+.message-card {
+    height: 100%;
+    background: #fff;
+    border: 0;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 7px 22px rgba(32,44,80,.06);
+    transition: .2s;
+}
+
+.message-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(32,44,80,.11);
+}
+
+.message-card-body {
+    padding: 21px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 245px;
+}
+
+.to-label {
+    display: inline-flex;
+    align-self: flex-start;
+    border-radius: 20px;
+    padding: 6px 12px;
+    background: #e9edff;
+    color: #465a88;
+    font-size: 11px;
+    font-weight: 750;
+}
+
+.message-text {
+    margin: 17px 0;
+    color: #53596b;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 70px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow-wrap: anywhere;
+}
+
+.song-info {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 13px 0;
+    border-top: 1px solid #f0f1f6;
+    margin-top: auto;
+}
+
+.song-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    background: #eeedff;
+    color: #6659b8;
+    font-size: 19px;
+    flex-shrink: 0;
+}
+
+.song-title {
+    color: var(--dm-navy);
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.song-artist {
+    color: #888fa3;
+    font-size: 12px;
+}
+
+.spotify-label {
+    color: #168542;
+    font-size: 11px;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+.btn-detail {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    background: #f0efff;
+    color: var(--dm-navy);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .2s;
+}
+
+.btn-detail:hover {
+    background: var(--dm-navy);
+    color: #fff;
+}
+
+.empty-state {
+    background: #fff;
+    border-radius: 19px;
+    padding: 45px 20px;
+    text-align: center;
+    color: #777f95;
+    box-shadow: 0 7px 25px rgba(32,44,80,.05);
+}
+
+.empty-icon {
+    font-size: 48px;
+    color: var(--dm-lavender);
+}
+
+.result-count {
+    color: #777f95;
+    font-size: 13px;
+}
+
+@media (max-width: 767px) {
+    .message-card-body {
+        min-height: 220px;
+    }
+}

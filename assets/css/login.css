@@ -1,0 +1,118 @@
+
+body {
+  background-color: #eaf1f8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.login-box {
+  width: 400px;
+  max-width: 100%;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Logo musik dan nama DearMelody */
+.brand-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 5px;
+}
+
+.music-logo {
+  font-size: 55px;
+  color: #315d8a;
+  line-height: 1;
+}
+
+.login-title {
+  color: #315d8a;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.login-description {
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px;
+  margin-top: 7px;
+  margin-bottom: 15px;
+  border: 1px solid #ced4da;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+/* Pembungkus kolom password */
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* Memberi ruang untuk ikon mata */
+.password-wrapper .form-control {
+  padding-right: 42px;
+}
+
+/* Tombol ikon mata */
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 17px;
+  border: none;
+  background: none;
+  color: #777;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 0;
+}
+
+.toggle-password:hover {
+  color: #315d8a;
+}
+
+/* Tombol login */
+.btn-login {
+  width: 100%;
+  padding: 11px;
+  background-color: #315d8a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-login:hover {
+  background-color: #24496f;
+}
+
+.register-text {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}

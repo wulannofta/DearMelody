@@ -1,0 +1,229 @@
+:root {
+    --dm-navy: #202C50;
+    --dm-blue: #465A88;
+    --dm-lavender: #B9B9EA;
+    --dm-bg: #E9E8F6;
+}
+
+body {
+    background: var(--dm-bg) !important;
+}
+
+/* Sidebar */
+.app-sidebar {
+    background: var(--dm-navy) !important;
+    color: #fff;
+}
+
+.sidebar-brand {
+    background: var(--dm-navy) !important;
+    border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.sidebar-brand .brand-link {
+    color: #fff !important;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: .3px;
+}
+
+.sidebar-brand .brand-link:hover {
+    color: var(--dm-lavender) !important;
+}
+
+.app-sidebar .nav-link {
+    color: #E3E6F2 !important;
+    border-radius: 9px;
+    margin: 3px 10px;
+    padding: 11px 13px;
+}
+
+.app-sidebar .nav-link:hover,
+.app-sidebar .nav-link.active {
+    background: var(--dm-blue) !important;
+    color: #fff !important;
+}
+
+.app-sidebar .nav-icon {
+    color: var(--dm-lavender) !important;
+}
+
+.app-sidebar .nav-link p {
+    margin-bottom: 0;
+}
+
+/* Header */
+.app-header {
+    background: #fff !important;
+    border-bottom: 1px solid #e5e7ef;
+}
+
+.app-header .nav-link {
+    color: var(--dm-navy) !important;
+}
+
+/* Area konten */
+.app-main {
+    background: var(--dm-bg) !important;
+}
+
+.app-content-header h1 {
+    color: var(--dm-navy);
+    font-weight: 700;
+}
+
+.breadcrumb-item a {
+    color: var(--dm-blue);
+    text-decoration: none;
+}
+
+.breadcrumb-item.active {
+    color: #68738e;
+}
+
+/* Kartu sambutan */
+.welcome-card {
+    background: linear-gradient(115deg, #202C50, #465A88);
+    color: #fff;
+    border: 0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(32,44,80,.12);
+}
+
+.welcome-card .welcome-icon {
+    font-size: 68px;
+    color: rgba(255,255,255,.22);
+}
+
+.welcome-card p {
+    color: #E5E9F5;
+}
+
+/* Menyamakan ukuran semua kotak informasi */
+.info-box {
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(32,44,80,.06);
+    height: 138px;
+    min-height: 138px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.info-box .info-box-icon {
+    width: 72px;
+    min-width: 72px;
+    height: 118px;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 27px;
+}
+
+.info-box .info-box-content {
+    min-width: 0;
+    overflow: hidden;
+}
+
+/* Menjaga tulisan agar tetap rapi */
+.info-box-text,
+.info-box-number,
+.info-box-content .small {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.icon-blue {
+    background: #465A88 !important;
+}
+
+.icon-purple {
+    background: #8585C8 !important;
+}
+
+.icon-sky {
+    background: #6B9BCB !important;
+}
+
+.icon-soft {
+    background: #737DA8 !important;
+}
+
+.info-box-text {
+    color: #65708b;
+    font-weight: 600;
+}
+
+.info-box-number {
+    color: var(--dm-navy);
+    font-size: 23px;
+    font-weight: 700;
+}
+
+/* Menu pengelolaan */
+.content-card {
+    border: 0;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(32,44,80,.06);
+}
+
+.content-card .card-title {
+    color: var(--dm-navy);
+    font-weight: 700;
+}
+
+.quick-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 14px;
+    border: 1px solid #e8eaf3;
+    border-radius: 11px;
+    color: var(--dm-navy);
+    text-decoration: none;
+    transition: .2s;
+    height: 100%;
+}
+
+.quick-link:hover {
+    background: #f4f5fc;
+    border-color: var(--dm-lavender);
+    color: var(--dm-blue);
+    transform: translateY(-2px);
+}
+
+.quick-link .quick-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #E9E8F6;
+    color: var(--dm-blue);
+    font-size: 21px;
+}
+
+.quick-link small {
+    display: block;
+    color: #7b849b;
+}
+
+.page-footer {
+    color: #7b849b;
+    font-size: 13px;
+}
+
+@media (max-width: 575.98px) {
+    .welcome-card .welcome-icon {
+        display: none;
+    }
+
+    .app-content {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
